@@ -1,0 +1,4 @@
+- [Главная](https://github.com/mltsv28/is-lab-works-2026/wiki/Home)
+- [Работа с Git](https://github.com/mltsv28/is-lab-works-2026/wiki/Git)
+- [Автоматическая проверка](https://github.com/mltsv28/is-lab-works-2026/wiki/CI)
+- [Макет интерфейса и прототип](https://github.com/mltsv28/is-lab-works-2026/wiki/Prototype)
